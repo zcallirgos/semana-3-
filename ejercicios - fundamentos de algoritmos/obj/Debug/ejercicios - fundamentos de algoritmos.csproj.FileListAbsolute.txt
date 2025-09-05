@@ -1,0 +1,8 @@
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\bin\Debug\ejercicios - fundamentos de algoritmos.exe.config
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\bin\Debug\ejercicios - fundamentos de algoritmos.exe
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\bin\Debug\ejercicios - fundamentos de algoritmos.pdb
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\obj\Debug\ejercicios - fundamentos de algoritmos.csproj.AssemblyReference.cache
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\obj\Debug\ejercicios - fundamentos de algoritmos.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\obj\Debug\ejercicios - fundamentos de algoritmos.exe
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\obj\Debug\ejercicios - fundamentos de algoritmos.pdb
+C:\Users\UCLAB812\Documents\ejercicios - fundamentos de algoritmos\ejercicios - fundamentos de algoritmos\obj\Debug\ejercicios - fundamentos de algoritmos.exe.config
